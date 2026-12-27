@@ -1,9 +1,11 @@
 #pragma once
 
-#define REG_SQRTCNT         (*(vu32*)0x040002B0)
-#define REG_SQRT_RESULT     (*(vu32*)0x040002B4)
+#include <nds/arm9/math.h> // Some REG_ defines that previously lived here.
+
+//#define REG_SQRTCNT         (*(vu32*)0x040002B0)
+//#define REG_SQRT_RESULT     (*(vu32*)0x040002B4)
 #define REG_SQRT_PARAM_LO   (*(vu32*)0x040002B8)
-#define REG_SQRT_PARAM      (*(vu64*)0x040002B8)
+//#define REG_SQRT_PARAM      (*(vu64*)0x040002B8)
 
 #define MATH_SQRTCNT_32BIT  0
 #define MATH_SQRTCNT_64BIT  1
