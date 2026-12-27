@@ -1,7 +1,9 @@
 #pragma once
 
-#define REG_SPICNT              (*(vu16*)0x040001C0)
-#define REG_SPIDATA             (*(vu16*)0x040001C2)
+#include <nds/arm7/serial.h> // Some REG_ defines that previously lived here.
+
+//#define REG_SPICNT              (*(vu16*)0x040001C0)
+//#define REG_SPIDATA             (*(vu16*)0x040001C2)
 
 #define SPICNT_SPEED_4_MHZ      (0 << 0)
 #define SPICNT_SPEED_2_MHZ      (1 << 0)

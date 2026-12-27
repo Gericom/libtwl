@@ -1,5 +1,6 @@
 #pragma once
 #include "rtosState.h"
+#include <nds/interrupts.h> // Has some REG_ defines that previously lived here.
 
 enum
 {
@@ -67,10 +68,10 @@ enum
 };
 #endif
 
-#define REG_IME     (*(vu32*)0x04000208)
+//#define REG_IME     (*(vu32*)0x04000208)
 
-#define REG_IE      (*(vu32*)0x04000210)
-#define REG_IF      (*(vu32*)0x04000214)
+//#define REG_IE      (*(vu32*)0x04000210)
+//#define REG_IF      (*(vu32*)0x04000214)
 
 #ifdef LIBTWL_ARM7
 #define REG_IE2     (*(vu32*)0x04000218)

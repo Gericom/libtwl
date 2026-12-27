@@ -1,7 +1,9 @@
 #pragma once
 
+#include <nds/system.h> // Some REG_ defines that previously lived here.
+
 #define REG_DISPSTAT                (*(vu16*)0x04000004)
-#define REG_VCOUNT                  (*(vu16*)0x04000006)
+//#define REG_VCOUNT                  (*(vu16*)0x04000006)
 
 #define DISPSTAT_IN_VBLANK          (1 << 0)
 #define DISPSTAT_IN_HBLANK          (1 << 1)

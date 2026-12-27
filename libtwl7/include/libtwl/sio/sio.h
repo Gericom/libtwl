@@ -1,5 +1,7 @@
 #pragma once
 
+#include <nds/input.h> // Some REG_ defines that previously lived here.
+
 #define KEYINPUT_KEY_A              (1 << 0)
 #define KEYINPUT_KEY_B              (1 << 1)
 #define KEYINPUT_KEY_SELECT         (1 << 2)
@@ -61,8 +63,8 @@
 #define REG_SIOCNT_L                (*(vu16*)0x04000128)
 #define REG_SIOCNT_H                (*(vu16*)0x0400012A)
 
-#define REG_KEYINPUT                (*(vu16*)0x04000130)
-#define REG_KEYCNT                  (*(vu16*)0x04000132)
+//#define REG_KEYINPUT                (*(vu16*)0x04000130)
+//#define REG_KEYCNT                  (*(vu16*)0x04000132)
 
 #define REG_RCNT0_L                 (*(vu16*)0x04000134)
 #define REG_RCNT0_H                 (*(vu16*)0x04000136)
